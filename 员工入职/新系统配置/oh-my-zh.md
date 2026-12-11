@@ -12,6 +12,16 @@ https://github.com/ohmyzsh/ohmyzsh
 chsh -s /bin/zsh
 ```
 
+- 切换主题
+
+> 默认主题不显示用户名和 hostname，ssh 登录其他环境时容易搞混
+
+编辑 `~/.zshrc`，修改 `ZSH_THEME` 字段。
+
+```bash
+ZSH_THEME="bira"
+```
+
 ## 插件
 
 ### zsh-autosuggestions & zsh-syntax-highlighting
@@ -69,4 +79,3 @@ export LANG=C.UTF-8
 
 
 每次登陆后需要 `source ~/.zshrc`，或者在 `/etc/zsh/zshrc` 文件末尾增加 `source ~/.zshrc`
-
